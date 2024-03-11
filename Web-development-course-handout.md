@@ -1,1 +1,0 @@
-# This wiki page aims to provide the students the Web Development course handouts.
